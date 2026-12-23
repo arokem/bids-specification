@@ -456,9 +456,9 @@
               "properties": {
                 "atlas": { "$ref": "#/definitions/json" },
                 "common_derivatives": { "$ref": "#/definitions/json" },
-                "tractography": { "$ref": "#/definitions/json" }
+                "diffusion": { "$ref": "#/definitions/json" }
               },
-              "required": ["atlas", "common_derivatives", "tractography"],
+              "required": ["atlas", "common_derivatives", "diffusion"],
               "additionalProperties": false
             },
             "^(?!derivatives$)[a-z_]+$": {
