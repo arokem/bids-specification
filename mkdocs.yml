@@ -29,7 +29,6 @@ nav:
           - BIDS Derivatives: derivatives/introduction.md
           - Common data types and metadata: derivatives/common-data-types.md
           - Imaging data types: derivatives/imaging.md
-          - Diffusion MRI: derivatives/diffusion-derivatives.md
           - Templates and atlases: derivatives/atlas.md
           - Diffusion MRI: derivatives/diffusion-derivatives.md
       - Longitudinal and multi-site studies: longitudinal-and-multi-site-studies.md
